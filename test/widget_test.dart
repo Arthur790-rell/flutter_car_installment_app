@@ -31,7 +31,7 @@ void main() {
     await tester.pumpWidget(const MyApp());
     await tester.pump(const Duration(milliseconds: 2999));
     expect(find.text('CAR INSTALLMENTS'), findsOneWidget);
-    expect(find.textContaining('Created by Nontawat'), findsOneWidget);
+    expect(find.textContaining('ตะวันฉาย ธรรมนาวาสน์ 6952D10025'), findsOneWidget);
     expect(find.byType(CarInputUi), findsNothing);
     await tester.pump(const Duration(milliseconds: 1));
     await tester.pumpAndSettle();

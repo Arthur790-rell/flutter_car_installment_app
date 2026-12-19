@@ -91,7 +91,7 @@ class _SplashScreenUiState extends State<SplashScreenUi> {
                       padding:
                           EdgeInsets.symmetric(vertical: 28, horizontal: 16),
                       child: Text(
-                        'Created by Nontawat\nSoutheast Asia University',
+                        'ตะวันฉาย ธรรมนาวาสน์ 6952D10025\nSoutheast Asia University',
                         textAlign: TextAlign.center,
                         style: TextStyle(
                           color: Color(0xFFB2BEDB),
